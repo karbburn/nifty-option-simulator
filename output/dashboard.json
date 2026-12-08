@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T00:39:25Z",
-  "last_trading_date": "2026-12-04",
-  "git_sha": "a30177afcaca37a9c4ac6ad2d6206fb6cbff7ece",
+  "generated_at": "2026-12-08T02:55:54Z",
+  "last_trading_date": "2026-12-07",
+  "git_sha": "21f706bd43ebcabba0e3b63916c024a7f0a4337e",
   "config": {
     "iv_flat": 0.125,
     "lot_size": 75,
@@ -71,11 +71,11 @@
     ]
   },
   "equity_stats": {
-    "n_days": 320,
+    "n_days": 321,
     "final_equity": 102330.88602940644,
     "max_drawdown": 162092.3229035872,
     "max_drawdown_pct": 3.9229228379287933,
-    "sharpe_annualized": 0.4611497104733271,
+    "sharpe_annualized": 0.46043025354451744,
     "annualization": 252,
     "sharpe_note": "mean/std of daily-dollar equity changes \u00d7 \u221a252 (portfolio MTM; ties/flat count as zero)"
   },
@@ -6302,6 +6302,10 @@
     {
       "date": "2026-12-04",
       "equity": 102330.88602940644
+    },
+    {
+      "date": "2026-12-07",
+      "equity": 102330.88602940644
     }
   ],
   "probability_table": [
@@ -6379,10 +6383,10 @@
     },
     {
       "weekday_pair": "Fri\u2192Mon",
-      "n": 61,
-      "p_up": 0.5737704918032787,
-      "ci_low": 0.4489523044494656,
-      "ci_high": 0.6898477806147472,
+      "n": 62,
+      "p_up": 0.5806451612903226,
+      "ci_low": 0.4566558474484658,
+      "ci_high": 0.6952241409222806,
       "side": "CE",
       "tradeable": false
     },
@@ -6484,14 +6488,14 @@
     {
       "weekday_pair": "Thu\u2192Fri",
       "side": "PE",
-      "n_in": 28,
-      "p_up": 0.32142857142857145,
-      "ci_low": 0.1793324692249496,
-      "ci_high": 0.5066115681914238,
-      "n_oos": 31,
-      "realized_p_up": 0.6129032258064516,
-      "realized_ci_low": 0.4382410861966073,
-      "realized_ci_high": 0.7626689857961975
+      "n_in": 29,
+      "p_up": 0.3448275862068966,
+      "ci_low": 0.19940718526674994,
+      "ci_high": 0.5265489590952386,
+      "n_oos": 30,
+      "realized_p_up": 0.6,
+      "realized_ci_low": 0.42320360253322475,
+      "realized_ci_high": 0.7540937188319815
     },
     {
       "weekday_pair": "Fri\u2192Mon",
@@ -6500,10 +6504,10 @@
       "p_up": 0.5483870967741935,
       "ci_low": 0.37772167637354503,
       "ci_high": 0.7083826401947998,
-      "n_oos": 30,
-      "realized_p_up": 0.6,
-      "realized_ci_low": 0.42320360253322475,
-      "realized_ci_high": 0.7540937188319815
+      "n_oos": 31,
+      "realized_p_up": 0.6129032258064516,
+      "realized_ci_low": 0.4382410861966073,
+      "realized_ci_high": 0.7626689857961975
     },
     {
       "weekday_pair": "Fri\u2192Tue",
@@ -7798,6 +7802,10 @@
     {
       "date": "2026-12-04",
       "equity": 263605.49188777496
+    },
+    {
+      "date": "2026-12-07",
+      "equity": 255863.63692905733
     }
   ],
   "live_positions": [
@@ -7807,9 +7815,9 @@
       "strike": 25650,
       "entry_date": "2026-12-03",
       "entry_premium": 162.21,
-      "live_premium": 68.55,
-      "live_pnl": -7024.1,
-      "pct_move": -57.74,
+      "live_premium": 14.08,
+      "live_pnl": -11109.76,
+      "pct_move": -91.32,
       "banked_floor": null,
       "days_to_expiry": 2
     }
