@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T10:45:17Z",
+  "generated_at": "2026-12-16T05:07:29Z",
   "last_trading_date": "2026-12-14",
-  "git_sha": "89c7010e2239c1eb74d886449c8753d159e377d2",
+  "git_sha": "37447e136c4472a6e640ed441dedae04efdaff10",
   "config": {
     "iv_flat": 0.125,
     "lot_size": 75,
@@ -7936,11 +7936,11 @@
       "strike": 25700,
       "entry_date": "2026-12-10",
       "entry_premium": 152.89,
-      "live_premium": 19.61,
-      "live_pnl": -9996.01,
-      "pct_move": -87.17,
+      "live_premium": 6.22,
+      "live_pnl": -11000.04,
+      "pct_move": -95.93,
       "banked_floor": null,
-      "days_to_expiry": 2
+      "days_to_expiry": 1
     }
   ],
   "next_trade_preview": {}
