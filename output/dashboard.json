@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T20:22:21Z",
+  "generated_at": "2026-12-21T21:38:22Z",
   "last_trading_date": "2026-12-18",
-  "git_sha": "3e6948941bd6dd0d0a41816bd3bcb27137edbb24",
+  "git_sha": "8e26ab2cc7ddbf2be3346fbc476f515efdfa8042",
   "config": {
     "iv_flat": 0.125,
     "lot_size": 75,
