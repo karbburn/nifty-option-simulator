@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T19:29:19Z",
-  "last_trading_date": "2026-12-23",
-  "git_sha": "84ff4fcfd927c20444c57f4d391ba867cb95570f",
+  "generated_at": "2026-12-25T17:52:58Z",
+  "last_trading_date": "2026-12-24",
+  "git_sha": "05842f0acf4f7745b2344db88ecbcd1b4dbf7145",
   "config": {
     "iv_flat": 0.125,
     "lot_size": 75,
@@ -71,11 +71,11 @@
     ]
   },
   "equity_stats": {
-    "n_days": 333,
+    "n_days": 334,
     "final_equity": 106550.79184872676,
     "max_drawdown": 162092.32290358673,
     "max_drawdown_pct": 3.9229228379287564,
-    "sharpe_annualized": 0.4666713942433758,
+    "sharpe_annualized": 0.46597166687156616,
     "annualization": 252,
     "sharpe_note": "mean/std of daily-dollar equity changes \u00d7 \u221a252 (portfolio MTM; ties/flat count as zero)"
   },
@@ -6570,6 +6570,10 @@
     {
       "date": "2026-12-23",
       "equity": 106550.79184872676
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 106550.79184872676
     }
   ],
   "probability_table": [
@@ -6611,10 +6615,10 @@
     },
     {
       "weekday_pair": "Wed\u2192Thu",
-      "n": 62,
-      "p_up": 0.5161290322580645,
-      "ci_low": 0.39447459605660673,
-      "ci_high": 0.6359014016175426,
+      "n": 63,
+      "p_up": 0.5079365079365079,
+      "ci_low": 0.38762886274954733,
+      "ci_high": 0.6273319118601534,
       "side": "CE",
       "tradeable": false
     },
@@ -6720,10 +6724,10 @@
       "p_up": 0.5714285714285714,
       "ci_low": 0.3907078562746876,
       "ci_high": 0.734914528758763,
-      "n_oos": 34,
-      "realized_p_up": 0.47058823529411764,
-      "realized_ci_low": 0.3145150447508847,
-      "realized_ci_high": 0.6326328701993107
+      "n_oos": 35,
+      "realized_p_up": 0.45714285714285713,
+      "realized_ci_low": 0.3046601928840721,
+      "realized_ci_high": 0.6181027493151624
     },
     {
       "weekday_pair": "Wed\u2192Fri",
@@ -8118,6 +8122,10 @@
     {
       "date": "2026-12-23",
       "equity": 278682.66679110297
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 320329.5768916843
     }
   ],
   "live_positions": [],
